@@ -1,0 +1,6 @@
+@WillianApiEmpresas_HostAddress = http://localhost:5167
+
+GET {{WillianApiEmpresas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
